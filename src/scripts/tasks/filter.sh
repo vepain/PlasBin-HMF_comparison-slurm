@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 filter_ready() {
     local line row uid raw out
     for line in "${SAMPLES[@]}"; do
