@@ -22,3 +22,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 -->
 
 <!-- next-header -->
+
+## [0.0.0] - 2026-11-28
+
+First release.
+
+It corresponds to the BMC Bioinformatics manuscript.
